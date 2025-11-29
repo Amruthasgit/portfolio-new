@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Amrutha Pemmasani | Software Engineer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Amrutha Pemmasani – Software Engineer, Frontend & Full-Stack Developer, AI & Web Developer, and UI/UX Designer in Figma."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- main styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <div class="nav-wrap">
+    <header class="nav">
+      <div class="nav-left">
+        <div class="nav-logo-circle">AP</div>
+        <div>
+          <div class="nav-logo-text">Amrutha Pemmasani</div>
+          <span class="nav-logo-sub">Software Engineer</span>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="assests/Amrutha_Pemmasani.docx" class="nav-resume" target="_blank">
+            <span class="nav-icon">⬇</span> Resume
+        </a>
+      </nav>
+
+      <button class="nav-burger" id="navBurger" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </header>
+
+    <nav class="nav-mobile" id="navMobile">
+      <a href="#hero">Home</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="Amrutha_Pemmasani_Resume.pdf" target="_blank">Resume</a>
+    </nav>
+  </div>
+
+  <!-- PAGE CONTENT -->
+  <main class="page">
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-left reveal">
+        <div class="hero-left-kicker">
+          <span class="pill-dot"></span>
+          Seeking SWE roles where I can build, learn & accelerate
+        </div>
+
+        <h1 class="hero-name">Amrutha Pemmasani</h1>
+
+        <p class="hero-title">
+          <span>Software Engineer</span>  - Frontend & Full Stack
+        </p>
+
+        <p class="hero-body">
+          I design and build modern, responsive, and data-driven web experiences -
+          from clean, intuitive UIs in React/Angular to scalable APIs, databases,
+          and analytics dashboards. I love turning ideas into polished products
+          that actually ship.
+        </p>
+
+        <div class="hero-roles">
+          <div class="pill">
+            <span class="pill-dot"></span> Full-Stack Developer
+          </div>
+          <div class="pill">
+            <span class="pill-dot"></span> Frontend Developer
+          </div>
+          <div class="pill">
+            <span class="pill-dot"></span> AI + Web Developer
+          </div>
+          <div class="pill">
+            <span class="pill-dot"></span> UI/UX Design in Figma
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a
+            href="assests/Amrutha_Pemmasani.docx"
+            class="btn-ghost"
+            target="_blank"
+          >
+            Download Resume
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>📍 Dallas, TX</span>
+          <span>🎓 MS ITM @ UT Dallas</span>
+          <span>💼 Open to SWE / Frontend / Full-Stack</span>
+        </div>
+      </div>
+
+      <!-- HERO RIGHT -->
+      <div class="hero-right reveal">
+        <div class="hero-shell">
+          <div class="hero-bg-orbit"></div>
+          <div class="hero-noise"></div>
+
+          <div class="hero-orbit-wrapper">
+            <div class="hero-orbit-core">AP</div>
+            <div class="hero-orbit-ring"></div>
+
+            <!-- floating tech orbs -->
+            <div class="skill-orb skill-orb-1">React</div>
+            <div class="skill-orb skill-orb-2">Express</div>
+            <div class="skill-orb skill-orb-3">Python</div>
+            <div class="skill-orb skill-orb-4">MySQL</div>
+            <div class="skill-orb skill-orb-5">MongoDB</div>
+            <div class="skill-orb skill-orb-6">Figma</div>
+            <div class="skill-orb skill-orb-7">AI / LLM</div>
+            <div class="skill-orb skill-orb-8">HTML / CSS</div>
+          </div>
+
+          <p class="hero-orbit-text">
+            I enjoy owning features end to end - translating requirements into
+            UX flows, designing in Figma, and delivering reliable, production-ready
+            code across the stack.
+          </p>
+
+        <div class="hero-right-bottom">
+            <div class="hero-highlights">
+                <p class="hero-highlights-label">Currently working on</p>
+                    <!-- Rotating text (no pill, no oval) -->
+                <p id="highlightText" class="highlight-plain">
+                    Interactive club & portfolio sites for student communities.
+                </p>
+
+            </div>
+        </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+     <section id="experience">
+  <div class="section-header reveal">
+    <div class="section-kicker">Experience</div>
+    <h2 class="section-title">Where I’ve been building & shipping</h2>
+    <p class="section-subtitle">
+      From banking systems and production support to UX-focused work, I’ve worked across frontend,
+      backend, data, and engineering workflows.
+    </p>
+  </div>
+
+  <div class="experience-two-col">
+
+    <!-- JOB 1 -->
+    <div class="exp-card reveal">
+      <div class="exp-top">
+        <h3>Software Engineer</h3>
+        <span class="exp-date">Mar 2023 – Nov 2023 · Chennai, India</span>
+      </div>
+
+      <div class="exp-company">HCL Technologies Ltd. (Contracted to Temenos)</div>
+
+      <ul class="exp-points">
+        <li>Developed full-stack banking applications for the Loans & Deposits module, combining secure backend APIs in Java/Python with Angular-based UIs for customer account and loan operations.</li>
+        <li>Built and optimized REST APIs and microservices to support mission-critical financial workflows, ensuring high availability and compliance.</li>
+        <li>Designed and maintained data models using SQL and NoSQL (MySQL, MongoDB), improving transaction performance and reporting accuracy.</li>
+        <li>Collaborated with cross-functional teams in an agile environment, delivering new features and enhancements across the full application stack.</li>
+        <li>Integrated REST APIs and optimized SQL queries, improving performance & reliability.Collaborated in Agile teams with code reviews and sprint cycles.</li>
+      </ul>
+    </div>
+
+    <!-- JOB 2 -->
+    <div class="exp-card reveal">
+      <div class="exp-top">
+        <h3>Product Engineer</h3>
+        <span class="exp-date">Sep 2021 – Mar 2023 · Chennai, India</span>
+      </div>
+
+      <div class="exp-company">Temenos India Pvt. Ltd</div>
+
+      <ul class="exp-points">
+        <li>Worked as a full-stack engineer on enterprise banking platforms, building frontend interfaces in Angular JavaScript integrated with scalable backend services in Java.</li>
+        <li>Designed and deployed REST APIs and microservices on Linux/Kubernetes clusters with AWS/Azure, ensuring system scalability and resilience.</li>
+        <li>Enhanced user-facing features with accessibility and usability improvements, increasing adoption and customer satisfaction.</li>
+        <li>Provided ongoing support, debugging, and enhancements across the full stack, ensuring performance, reliability, and compliance with banking standards.</li>
+        <li>Actively participated in agile sprints, code reviews, and cross-team technical discussions to maintain quality and accelerate delivery.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+    
+          <!--<section id="experience">
+      <div class="section-header reveal">
+        <div class="section-kicker">Experience</div>
+        <h2 class="section-title">Where I’ve been building & shipping</h2>
+        <p class="section-subtitle">
+          From banking systems and production support to student-led initiatives
+          and analytics projects — I’ve worked across frontend, backend,
+          data, and UX.
+        </p>
+      </div>
+
+      <div class="experience-layout">
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-row-1">
+              <div class="timeline-role">Software Engineer</div>
+              <div class="timeline-meta">Mar 2023 – Nov 2023 · Chennai, India</div>
+            </div>
+            <div class="timeline-company">HCL Technologies</div>
+            <ul class="timeline-bullets">
+              <li>
+                Built and maintained web-based banking workflows using Angular,
+                HTML, CSS, and JavaScript to improve customer experience.
+              </li>
+              <li>
+                Integrated REST APIs and optimized SQL queries, improving
+                response times and stability for production systems.
+              </li>
+              <li>
+                Simplified complex flows into cleaner UI patterns, reducing
+                friction for both bankers and customers.
+              </li>
+              <li>
+                Collaborated in Agile teams with code reviews, sprint planning,
+                and regular releases.
+              </li>
+            </ul>
+          </article>
+
+          <article class="job-card">
+            <div class="timeline-row-1">
+              <div class="timeline-role">Product Engineer</div>
+              <div class="timeline-meta">Sep 2021 – Mar 2023 · Chennai, India</div>
+            </div>
+            <div class="timeline-company">Temenos India Pvt. Ltd</div>
+            <ul class="timeline-bullets">
+              <li>
+                Supported enterprise banking products, debugging production issues
+                across application code and database layers.
+              </li>
+              <li>
+                Performed root-cause analysis for performance and data issues,
+                partnering with global teams and clients.
+              </li>
+              <li>
+                Wrote scripts and tooling to streamline repetitive investigations
+                and improve response times.
+              </li>
+            </ul>
+          </article>
+             <article class="timeline-item">
+            <div class="timeline-row-1">
+              <div class="timeline-role">Web Designer Officer</div>
+              <div class="timeline-meta">Jan 2024 – Present · Dallas, TX</div>
+            </div>
+            <div class="timeline-company">Codexe Club · UT Dallas</div>
+            <ul class="timeline-bullets">
+              <li>
+                Design and maintain the club website, focusing on accessibility,
+                visual hierarchy, and ease of navigation.
+              </li>
+              <li>
+                Use Figma for UI/UX exploration and HTML/CSS/JS for implementation
+                of interactive event and registration pages.
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <aside class="experience-highlight-card reveal">
+          <div class="section-kicker" style="margin-bottom: 0.4rem;">
+            Highlight
+          </div>
+          <div class="experience-highlight-title">
+            Mental health analytics & AI-driven tooling
+          </div>
+          <p>
+            Alongside my professional roles, I’ve been building projects that
+            combine engineering, data, and AI — especially around mental health,
+            pricing engines, and developer experience.
+          </p>
+          <ul class="experience-highlight-list">
+            <li>
+              MySQL → Power BI pipelines with embedded dashboards for university
+              mental health data.
+            </li>
+            <li>
+              Full-stack apps that integrate LLMs for explanations, triage, and
+              debugging workflows.
+            </li>
+            <li>
+              Internal tools for student clubs to automate forms, events, and
+              feedback collection.
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section> -->
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="section-header reveal">
+        <div class="section-kicker">Skills</div>
+        <h2 class="section-title">What I work with day to day</h2>
+        <p class="section-subtitle">
+          I enjoy owning features across the stack — from Figma wireframes and
+          React components to APIs, databases, and analytics.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <h3>Frontend Engineering</h3>
+          <p>
+            Modern, responsive interfaces with a focus on clarity, accessibility,
+            and performance.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Angular</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">HTML · CSS</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3>Full-Stack & APIs</h3>
+          <p>
+            Building and wiring up REST APIs, auth, and backend logic that support
+            real-world workflows.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Flask</span>
+            <span class="skill-tag">Java</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3>Databases & Data</h3>
+          <p>
+            Designing schemas, writing efficient queries, and connecting data to
+            dashboards and apps.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Power BI</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3>AI + Web</h3>
+          <p>
+            Integrating LLMs and analytics into web products, focusing on developer
+            tools and decision support.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">LLM Apps</span>
+            <span class="skill-tag">Prompting</span>
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">Data Pipelines</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3>UI/UX & Figma</h3>
+          <p>
+            Turning requirements into flows, wireframes, and component libraries
+            that are straightforward to build.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Design Systems</span>
+            <span class="skill-tag">Prototyping</span>
+            <span class="skill-tag">User Flows</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3>Collaboration & Delivery</h3>
+          <p>
+            Working with cross-functional teams in Agile environments, shipping
+            iteratively and responsibly.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Agile</span>
+            <span class="skill-tag">Git · GitHub</span>
+            <span class="skill-tag">Code Reviews</span>
+            <span class="skill-tag">Documentation</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="section-header reveal">
+        <div class="section-kicker">Projects</div>
+        <h2 class="section-title">A snapshot of what I’ve built</h2>
+        <p class="section-subtitle">
+          These are a few projects that represent how I think about UX, data,
+          and engineering together.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-chip">Featured</div>
+          <h3>Smart Mental Health Dashboard</h3>
+          <p class="project-tech">MySQL · Power BI · Python · Web Embeds</p>
+          <p class="project-desc">
+            Developed a full-stack web application using ReactJS, MongoDB, MySQL, and Python Flask, integrating MySQL Connector to tableau and improve data retrieval speed by 40% and enhance storage efficiency for mental health resources. 
+            Designed Power BI dashboards by connecting MySQL data dynamically to visualize trends in mental health indicators across students, enabling 25% improved analysis accuracy.
+
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link" target="_blank">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-chip"> UI/UX · Frontend · Backend</div>
+          <h3>Resilient Privacy</h3>
+          <p class="project-tech">Figma · ExpressJS · JavaScript</p>
+          <p class="project-desc">
+            Designed the full UI in Figma and developed the backend infrastructure to implement end-to-end workflows (Task + Action). 
+            This combined design-to-development process enhanced usability and delivered a seamless, production-ready experience for users (Result).
+          </p>
+          <div class="project-links">
+            <a
+              href="https://amruthasgit.github.io/amrutha-portfolio"
+              class="project-link"
+              target="_blank"
+            >
+              GitHub
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-chip">Full Stack</div>
+          <h3>Smart Receipt Budget App</h3>
+          <p class="project-tech">React · Node.js · LLM APIs · PostgreSQL</p>
+          <p class="project-desc">
+            Built a FastAPI  Python backend for OCR NLP–powered receipt processing, enabling automated extraction, classification, and data in MongoDB PostgreSQL, along with interactive visual dashboards using Chart.js.
+            Implemented cloud-ready architecture with structured error handling, automated unit tests, and seamless deployment pipelines to ensure reliability, scalability, and smooth end-to-end performance.
+
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link" target="_blank">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-header reveal">
+        <div class="section-kicker">Contact</div>
+        <h2 class="section-title">Let’s work together</h2>
+        <p class="section-subtitle">
+          I’m actively looking for Software Engineer, Frontend, Full-Stack, and
+          AI + Web Developer roles. If you’re building something meaningful,
+          I’d love to talk.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <article class="contact-card reveal">
+          <div class="contact-piece">
+            <span>Location</span>
+            Dallas, TX · Open to relocation & remote
+          </div>
+          <div class="contact-piece">
+            <span>Email</span>
+            <a href="mailto:amrutha.pemmasani@utdallas.edu">
+              amrutha.pemmasani@utdallas.edu
+            </a>
+          </div>
+          <!-- <div class="contact-piece">
+            <span>Phone</span>
+            <a href="tel:+19453081450">+1 (945) 308-1450</a>
+          </div> -->
+        </article>
+
+        <article class="contact-card reveal">
+          <h3>Quick links</h3>
+          <p>
+            Feel free to reach out about full-time roles, internships, or
+            collaborations. I’m especially excited by teams working on
+            developer tools, analytics, and thoughtful products.
+          </p>
+          <div class="contact-links">
+            <a
+              href="https://www.linkedin.com/in/amrutha-pemmasani/"
+              target="_blank"
+              class="contact-link-pill"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/amruthasgit"
+              target="_blank"
+              class="contact-link-pill"
+            >
+              GitHub
+            </a>
+            <a href="mailto:amruthapemmasani@gmail.com?subject=Hi%20Amrutha%2C%20Let%E2%80%99s%20Connect"
+                class="contact-link-pill">
+                Email Me
+            </a>
+
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <span>© 2025 · Designed & coded by Amrutha Pemmasani</span>
+      <span>Built with HTML, CSS, and a lot of late-night energy.</span>
+    </footer>
+  </main>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
